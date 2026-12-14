@@ -62,14 +62,14 @@ This is the top five and SQL leads by a wide margin, followed by Excel and Pytho
 
 ### 4. Top-Paying Skills
 
-I compared average salaries across skills to see which ones align with higher pay.
+I compared average salaries across skills to see which ones have higher pay.
 
 - PySpark had the highest average salary at around $208K.
 - PostgreSQL, GCP, Scala, and Scikit-learn sit at the bottom of this top-25 list ($121k-$125k)
 
 Takeaway:
 - Engineering and deployment skills (like PySpark, Databricks, and Kubernetes) pay more than basic analysis skills.
-- Common core skills have lower pay because they show up in many entry-level roles, while specialized skills pay much higher.
+- Common core skills have lower pay because they show up in many entry-level roles, while specialised skills pay much higher.
 
 ### 5. Optimal Skills to Learn
 
@@ -102,6 +102,6 @@ While working on this project, I practised:
 
 This project helped me improve my SQL skills and understand more about the data analyst job market.
 
-The results showed that SQL, Python, and Tableau are the most demanded skills required for data analyst jobs. While skills in data engineering and cloud systems, such as PySpark, Snowflake, and Azure are linked to higher pay.
+The results showed that SQL, Python, and Tableau are the most demanded skills required for data analyst jobs. While specialised skills such as in data engineering and cloud systems are linked to higher pay.
 
 Overall, the best skills to invest in depend on your goal, and weighing both job demand and salary helps make a smarter choice.
