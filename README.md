@@ -1,16 +1,12 @@
-# Data Analyst Job Market Analysis | SQL
+# Data Analyst Job Market Analysis Using SQL
 
 ## Introduction
 
-In this project, I used SQL to analyse data analyst job postings and explore what the market looks like for remote roles. I focused on finding out which jobs pay the most, which skills employers ask for most often, and which skills offer a strong mix of pay and job opportunities.
-
-I set up a relational database in PostgreSQL, loaded job posting and skill data, and wrote SQL queries to examine salary and demand patterns.
+I analysed data analyst job postings and what the market looks like for remote roles, using SQL. I was able to find out which jobs pay the most, which skills employers ask for most often, and which skills offer a strong combination of high-pay and job opportunities.
 
 ## Background
 
-I built this project to practise writing practical SQL queries on job market data rather than isolated textbook exercises.
-
-The analysis centres on five questions:
+This is a practice project for me to apply my SQL skills and answer these five questions using real job posting data:
 
 - What are the highest-paying remote data analyst jobs?
 - What skills are required for high-paying jobs?
@@ -29,7 +25,7 @@ The analysis centres on five questions:
 
 ### 1. Top-Paying Data Analyst Jobs
 
-I looked at the 10 highest-paying remote data analyst roles ranked by reported annual salary.
+I looked at the highest-paying remote data analyst roles ranked by reported annual salary. The table below shows the highest two: 
 
 | Company | Job Title | Annual Salary |
 | --- | --- | --- |
@@ -62,7 +58,7 @@ I counted how often skills appeared across remote data analyst job postings to s
 | Tableau | 3,745 |
 | Power BI | 2,609 |
 
-SQL leads by a wide margin, followed by Excel and Python, with Tableau and Power BI also heavily requested. For anyone aiming for core analyst roles, these are practical foundations to prioritise.
+This is the top five and SQL leads by a wide margin, followed by Excel and Python, with Tableau and Power BI also heavily requested. For anyone aiming for core analyst roles, these are the skills to learn and prioritise.
 
 ### 4. Top-Paying Skills
 
@@ -90,8 +86,7 @@ Go had the highest average salary in this filtered view, while Python and Tablea
 Takeaway: High average pay does not always guarantee high job volume. Looking at both demand and salary together gives a much more realistic view of what to learn next.
 
 ## What I Learned
-
-Working through this project helped me get comfortable structuring end-to-end SQL analysis across multiple tables:
+While working on this project, I practised:
 
 - Using JOINs to connect job postings, companies, and skills tables.
 - Writing CTEs (WITH) to keep multi-step queries readable and modular.
@@ -102,8 +97,8 @@ Working through this project helped me get comfortable structuring end-to-end SQ
 
 ## Conclusions
 
-This project gave me hands-on practice with PostgreSQL and a clearer picture of what data analyst job postings look for.
+This project helped me improve my SQL skills and understand more about the data analyst job market.
 
-SQL, Excel, and Python remain central to job demand, while skills like SQL, Python, and Tableau feature heavily in top-paying remote roles. Meanwhile, tools and platforms tied to scale and cloud infrastructure—such as PySpark, Snowflake, and Azure—are linked to higher pay.
+The results showed that SQL, Python, and Tableau are among the skills required for high-paying data analyst jobs. Meanwhile, tools and platforms tied to scale and cloud infrastructure—such as PySpark, Snowflake, and Azure—are linked to higher pay.
 
 Overall, the best skills to invest in depend on your goal, and weighing both job demand and salary helps make a smarter choice.
