@@ -64,9 +64,12 @@ This is the top five and SQL leads by a wide margin, followed by Excel and Pytho
 
 I compared average salaries across skills to see which ones align with higher pay.
 
-- Big data at scale stands out: PySpark had the highest average salary at around $208K—roughly $19K above the #2 skill and $66K above the median—pointing to a clear premium for large-scale data processing beyond basic Python.
-- Production and delivery pay more than pure analysis: Skills tied to shipping, scaling, and engineering workflows—such as PySpark, Databricks, Kubernetes, GitLab, Bitbucket, and Jenkins—clustered near the top.
-- Common core tools sit lower in the top 25: Skills like PostgreSQL, GCP, Scala, and Scikit-learn appeared near the lower end of the top 25 (around $121K–$125K), largely because they show up across a broader range of roles while rarer scale and DevOps skills pull the top averages higher.
+- PySpark had the highest average salary at around $208K.
+- PostgreSQL, GCP, Scala, and Scikit-learn sit at the bottom of this top-25 list ($121k-$125k)
+
+Takeaway:
+- Engineering and deployment skills (like PySpark, Databricks, and Kubernetes) pay more than basic analysis skills.
+- Common core skills have lower pay because they show up in many entry-level roles, while specialized skills pay much higher.
 
 ### 5. Optimal Skills to Learn
 
@@ -99,6 +102,6 @@ While working on this project, I practised:
 
 This project helped me improve my SQL skills and understand more about the data analyst job market.
 
-The results showed that SQL, Python, and Tableau are among the skills required for high-paying data analyst jobs. Meanwhile, tools and platforms tied to scale and cloud infrastructure—such as PySpark, Snowflake, and Azure—are linked to higher pay.
+The results showed that SQL, Python, and Tableau are the most demanded skills required for data analyst jobs. While skills in data engineering and cloud systems, such as PySpark, Snowflake, and Azure are linked to higher pay.
 
 Overall, the best skills to invest in depend on your goal, and weighing both job demand and salary helps make a smarter choice.
