@@ -2,7 +2,7 @@
 
 ## Introduction
 
-I analysed data analyst job postings and what the market looks like for remote roles, using SQL. I was able to find out which jobs pay the most, which skills employers ask for most often, and which skills offer a strong combination of high-pay and job opportunities.
+I analysed data analyst job postings and what the market looks like for remote roles, using SQL. I set up a relational database in PostgreSQL, loaded job posting and skill data, and wrote SQL queries to examine salary and demand patterns.
 
 ## Background
 
