@@ -2,7 +2,7 @@
 
 ## Introduction
 
-I analysed data analyst job postings and what the market looks like for remote roles, using SQL. I set up a relational database in PostgreSQL, loaded job posting and skill data, and wrote SQL queries to examine salary and demand patterns.
+I analysed data analyst job postings to see what the market looks like for remote roles by setting up a relational database in PostgreSQL, loading the job posting and skill data, and writing SQL queries.
 
 ## Background
 
