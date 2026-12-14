@@ -16,10 +16,10 @@ This is a practice project for me to apply my SQL skills and answer these five q
 
 ## Tools I Used
 
-- PostgreSQL: To store the dataset across tables and run analytical queries.
-- SQL: To filter, join, group, and aggregate job posting and skill records.
+- PostgreSQL: To store and query the data.
+- SQL: To write queries.
 - Visual Studio Code: To write, organise, and execute SQL scripts.
-- Git & GitHub: To manage and publish the project.
+- Git & GitHub: To manage and publish my project.
 
 ## The Analysis
 
