@@ -19,7 +19,7 @@ This is a practice project for me to apply my SQL skills and answer these five q
 - PostgreSQL: To store the dataset across tables and run analytical queries.
 - SQL: To filter, join, group, and aggregate job posting and skill records.
 - Visual Studio Code: To write, organise, and execute SQL scripts.
-- Git & GitHub: To track changes and publish the project (https://github.com/zayns-ml).
+- Git & GitHub: To manage and publish the project.
 
 ## The Analysis
 
