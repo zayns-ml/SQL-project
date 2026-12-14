@@ -1,4 +1,4 @@
-# Data Analyst Job Market Analysis Using SQL
+# Analysis of the Data Analyst Job Market Using SQL
 
 ## Introduction
 
