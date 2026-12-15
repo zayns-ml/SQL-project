@@ -2,7 +2,7 @@
 
 ## Introduction
 
-I analysed data analyst job postings to see what the market looks like for remote roles. This is a practice project for me to apply my SQL skills and answer these five questions using real job posting data:
+I analysed data analyst job postings to see what the market looks like for remote roles. This is a practice project for me to apply my SQL skills and to help job seekers in the data analysis field to answer these five questions using real job posting data:
 
 - What are the highest-paying remote data analyst jobs?
 - What skills are required for high-paying jobs?
@@ -98,4 +98,4 @@ While working on this project, I practised:
 
 ## Conclusions
 
-This project helped me improve my SQL skills and understand more about the data analyst job market. Also, it helps anyone seeking job in the data analyst field to make a smarter choice of skills to invest in based on their goals and by weighing both job demand and their salary target.
+This project helped me improve my SQL skills and understand more about the data analyst job market. Also, it helps anyone seeking data analysis job to make a smarter choice of skills to invest in based on their goals and by weighing both job demand and their salary target.
