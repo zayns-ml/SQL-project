@@ -65,7 +65,7 @@ I compared average salaries across skills to see which ones have higher pay.
 - PySpark had the highest average salary at around $207K.
 - PostgreSQL, GCP, Scala, and Scikit-learn sit at the bottom of this top-25 list ($121k-$125k)
 
-Takeaway:
+This result shows that:
 - Specialised skills such as in engineering and deployment skills (e.g PySpark, Databricks, and Kubernetes) pay much higher than basic analysis skills.
 - Common core skills have lower pay because they show up in many entry-level roles.
 
@@ -84,7 +84,7 @@ To balance pay with real job volume, I compared demand counts and average salari
 
 Go had the highest average salary in this filtered view, while Python and Tableau offered much higher posting counts. Cloud data platforms like Snowflake and Azure struck a solid middle ground between salary and demand.
 
-Takeaway: High average pay does not always guarantee high job volume. Looking at both demand and salary together gives a much more realistic view of what to skills to learn next.
+From this, we can conclude that high average pay does not always guarantee high job volume. Looking at both demand and salary together gives a much more realistic view of what to skills to learn next.
 
 ## What I Learned
 While working on this project, I practised:
@@ -98,8 +98,4 @@ While working on this project, I practised:
 
 ## Conclusions
 
-This project helped me improve my SQL skills and understand more about the data analyst job market.
-
-The results showed that SQL, Python, and Tableau are the most demanded skills required for data analyst jobs. While specialised skills such as in data engineering and cloud systems are linked to higher pay.
-
-Overall, the best skills to invest in depend on your goal, and weighing both job demand and salary helps make a smarter choice.
+This project helped me improve my SQL skills and understand more about the data analyst job market. Also, it helps anyone seeking job in the data analyst field to make a smarter choice of skills to invest in based on their goals and by weighing both job demand and their salary target.
