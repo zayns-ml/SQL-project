@@ -1,6 +1,6 @@
 # Analysis of the Data Analyst Job Market Using SQL
 
-## Background
+## Introduction
 
 I analysed data analyst job postings to see what the market looks like for remote roles. This is a practice project for me to apply my SQL skills and answer these five questions using real job posting data:
 
