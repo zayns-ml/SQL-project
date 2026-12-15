@@ -50,7 +50,7 @@ The result of the top 10 paying data analyst roles spans from $184,000,with the 
 
 ### 2. Skills Required for Top-Paying Jobs
 
-I checked which skills appeared most frequently across the 10 highest-paying remote job postings.
+I checked which skills appeared most frequently across the 10 highest-paying job postings.
 
 | Skill | Job Postings |
 | --- | --- |
