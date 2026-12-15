@@ -4,7 +4,7 @@
 
 This is a practice project for me to apply my SQL skills and to help job seekers in the data analysis field by answering these five questions using real job posting data:
 
-- What are the highest-paying remote data analyst jobs?
+- What are the highest-paying data analyst jobs?
 - What skills are required for high-paying jobs?
 - Which skills are most requested by employers?
 - Which skills have the highest average salaries?
@@ -19,9 +19,9 @@ This is a practice project for me to apply my SQL skills and to help job seekers
 
 ## The Analysis
 
-### 1. Top-Paying Remote Data Analyst Jobs
+### 1. Top-Paying Data Analyst Jobs
 
-I looked at the highest-paying remote data analyst roles ranked by reported annual salary using the query below:
+I looked at the highest-paying data analyst roles ranked by reported annual salary using the query below:
 
 ````sql
 SELECT	
