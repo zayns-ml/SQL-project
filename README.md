@@ -114,4 +114,4 @@ While working on this project, I practised:
 
 ## Conclusions
 
-This project helped me improve my SQL skills and understand more about the data analyst job market. Also, it helps anyone seeking data analysis job to make a smarter choice of skills to invest in based on their goals and by weighing both job demand and their salary target.
+The findings from this analysis is a useful guide for anyone seeking data analysis job to make a smarter choice of skills to invest in based on their goals and by weighing both job demand and their salary target.
