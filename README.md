@@ -21,14 +21,30 @@ I analysed data analyst job postings to see what the market looks like for remot
 
 ### 1. Top-Paying Data Analyst Jobs
 
-I looked at the highest-paying remote data analyst roles ranked by reported annual salary. The table below shows the highest two: 
+I looked at the highest-paying remote data analyst roles ranked by reported annual salary using the query below:
 
-| Company | Job Title | Annual Salary |
-| --- | --- | --- |
-| AT&T | Associate Director – Data Insights | $255,829.50 |
-| Pinterest | Data Analyst, Marketing | $232,423 |
-
-These results show that some remote data analyst roles pay well above $200K.
+````sql
+SELECT	
+SELECT	
+	job_id,
+	job_title,
+	job_location,
+	job_schedule_type,
+	salary_year_avg,
+	job_posted_date,
+    name AS company_name
+FROM
+    job_postings_fact
+LEFT JOIN company_dim ON job_postings_fact.company_id = company_dim.company_id
+WHERE
+    job_title_short = 'Data Analyst' AND 
+    job_location = 'Anywhere' AND 
+    salary_year_avg IS NOT NULL
+ORDER BY
+    salary_year_avg DESC
+LIMIT 10;
+````
+The result of the top 10 paying data analyst roles span from $184,000 to $650,000, indicating significant salary potential in the field.some remote data analyst roles pay well with the highest $650,000!.
 
 ### 2. Skills Required for Top-Paying Jobs
 
@@ -97,5 +113,13 @@ While working on this project, I practised:
 - Managing database setup, table modifications, and analysis scripts in PostgreSQL.
 
 ## Conclusions
+
+###Insights
+
+- **Top-Paying Data Analyst Jobs**: The highest-paying jobs for data analysts that allow remote work offer a wide range of salaries, the highest at $650,000!
+- Skills for Top-Paying Jobs: High-paying data analyst jobs require advanced proficiency in SQL, suggesting it’s a critical skill for earning a top salary.
+- Most In-Demand Skills: SQL is also the most demanded skill in the data analyst job market, thus making it essential for job seekers.
+- Skills with Higher Salaries: Specialized skills, such as SVN and Solidity, are associated with the highest average salaries, indicating a premium on niche expertise.
+- Optimal Skills for Job Market Value: SQL leads in demand and offers for a high average salary, positioning it as one of the most optimal skills for data analysts to learn to maximize their market value.
 
 This project helped me improve my SQL skills and understand more about the data analyst job market. Also, it helps anyone seeking data analysis job to make a smarter choice of skills to invest in based on their goals and by weighing both job demand and their salary target.
