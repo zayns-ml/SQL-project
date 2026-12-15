@@ -58,7 +58,7 @@ I checked which skills appeared most frequently across the 10 highest-paying job
 | Python | 7 |
 | Tableau | 6 |
 
-For anyone aiming for high-paying data analyst roles, advanced proficiency in SQL is very essential. Python, and Tableau also stood out among the core technical skills required for top-paying jobs.
+For anyone aiming for high-paying data analyst roles, advanced proficiency in SQL is very essential. Python and Tableau also stood out among the core technical skills required for top-paying jobs.
 
 ### 3. Most In-Demand Skills
 
@@ -84,8 +84,8 @@ I compared average salaries across skills to see which ones have higher pay.
 - PostgreSQL, GCP, Scala, and Scikit-learn sit at the bottom of this top-25 list ($121k-$125k)
 
 This result shows that:
-- Expertise in specialised skills such as in ML, data engineering, deployment, cloud computing,etc (e.g PySpark, Databricks, and Kubernetes) pay much higher than basic analysis skills.
-- Common core skills have lower pay because they show up in many entry-level roles.
+- Expertise in specialised skills such as in ML, data engineering, deployment, cloud computing,etc (e.g PySpark) pay much higher than basic analysis skills.
+- Common core skills (e.g PostgreSQL) have lower pay because they show up in many entry-level roles.
 
 ### 5. Optimal Skills to Learn
 
