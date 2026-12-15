@@ -2,9 +2,9 @@
 
 ## Introduction
 
-I analysed data analyst job postings to see what the market looks like for remote roles. This is a practice project for me to apply my SQL skills and answer these five questions using real job posting data:
+This is a practice project for me to apply my SQL skills and to help job seekers in the data analysis field by answering these five questions using real job posting data:
 
-- What are the highest-paying remote data analyst jobs?
+- What are the highest-paying data analyst jobs?
 - What skills are required for high-paying jobs?
 - Which skills are most requested by employers?
 - Which skills have the highest average salaries?
@@ -21,14 +21,30 @@ I analysed data analyst job postings to see what the market looks like for remot
 
 ### 1. Top-Paying Data Analyst Jobs
 
-I looked at the highest-paying remote data analyst roles ranked by reported annual salary. The table below shows the highest two: 
+I looked at the highest-paying data analyst roles ranked by reported annual salary using the query below:
 
-| Company | Job Title | Annual Salary |
-| --- | --- | --- |
-| AT&T | Associate Director – Data Insights | $255,829.50 |
-| Pinterest | Data Analyst, Marketing | $232,423 |
-
-These results show that some remote data analyst roles pay well above $200K.
+````sql
+SELECT	
+SELECT	
+	job_id,
+	job_title,
+	job_location,
+	job_schedule_type,
+	salary_year_avg,
+	job_posted_date,
+    name AS company_name
+FROM
+    job_postings_fact
+LEFT JOIN company_dim ON job_postings_fact.company_id = company_dim.company_id
+WHERE
+    job_title_short = 'Data Analyst' AND 
+    job_location = 'Anywhere' AND 
+    salary_year_avg IS NOT NULL
+ORDER BY
+    salary_year_avg DESC
+LIMIT 10;
+````
+The result of the top 10 paying data analyst roles span from $184,000 to $650,000. This shows that some remote data analyst roles pay well, the highest **$650,000**!
 
 ### 2. Skills Required for Top-Paying Jobs
 
@@ -46,7 +62,7 @@ SQL, Python, and Tableau stood out as the core technical skills required for top
 
 I counted how often skills appeared across remote data analyst job postings to see baseline employer demand.
 
-| Skill | Job Postings |
+| Skill | Demand Count |
 | --- | --- |
 | SQL | 7,291 |
 | Excel | 4,611 |
@@ -65,8 +81,8 @@ I compared average salaries across skills to see which ones have higher pay.
 - PySpark had the highest average salary at around $207K.
 - PostgreSQL, GCP, Scala, and Scikit-learn sit at the bottom of this top-25 list ($121k-$125k)
 
-Takeaway:
-- Specialised skills such as in engineering and deployment skills (e.g PySpark, Databricks, and Kubernetes) pay much higher than basic analysis skills.
+This result shows that:
+- Specialised skills such as in ML, data engineering, deployment, cloud computing,etc (e.g PySpark, Databricks, and Kubernetes) pay much higher than basic analysis skills.
 - Common core skills have lower pay because they show up in many entry-level roles.
 
 ### 5. Optimal Skills to Learn
@@ -84,7 +100,7 @@ To balance pay with real job volume, I compared demand counts and average salari
 
 Go had the highest average salary in this filtered view, while Python and Tableau offered much higher posting counts. Cloud data platforms like Snowflake and Azure struck a solid middle ground between salary and demand.
 
-Takeaway: High average pay does not always guarantee high job volume. Looking at both demand and salary together gives a much more realistic view of what to skills to learn next.
+From this, we can conclude that high average pay does not always guarantee high job volume. Looking at both demand and salary together gives a much more realistic view of what to skills to learn next.
 
 ## What I Learned
 While working on this project, I practised:
@@ -98,8 +114,4 @@ While working on this project, I practised:
 
 ## Conclusions
 
-This project helped me improve my SQL skills and understand more about the data analyst job market.
-
-The results showed that SQL, Python, and Tableau are the most demanded skills required for data analyst jobs. While specialised skills such as in data engineering and cloud systems are linked to higher pay.
-
-Overall, the best skills to invest in depend on your goal, and weighing both job demand and salary helps make a smarter choice.
+The findings from this analysis is a useful guide for anyone seeking data analysis job to make a smarter choice of skills to invest in based on their goals and by weighing both job demand and their salary target.
