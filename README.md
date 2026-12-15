@@ -100,7 +100,7 @@ To balance pay with real job volume, I compared demand counts and average salari
 | Tableau | 230 | $99,288 |
 | SQL Server | 35 | $97,786 |
 
-Go had the highest average salary, while Python and Tableau offered much higher posting counts. Cloud data platforms like Snowflake and Azure struck a solid middle ground between salary and demand.
+Go has the highest average salary, while Python and Tableau have higher posting counts. Cloud data platforms like Snowflake and Azure have a middle ground between salary and demand.
 
 From this, we can conclude that high average pay does not always guarantee high job volume. Looking at both demand and salary together gives a much more realistic view of what to skills to learn next.
 
