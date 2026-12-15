@@ -1,12 +1,8 @@
 # Analysis of the Data Analyst Job Market Using SQL
 
-## Introduction
-
-I analysed data analyst job postings to see what the market looks like for remote roles by setting up a relational database in PostgreSQL, loading the job posting and skill data, and writing SQL queries.
-
 ## Background
 
-This is a practice project for me to apply my SQL skills and answer these five questions using real job posting data:
+I analysed data analyst job postings to see what the market looks like for remote roles. This is a practice project for me to apply my SQL skills and answer these five questions using real job posting data:
 
 - What are the highest-paying remote data analyst jobs?
 - What skills are required for high-paying jobs?
