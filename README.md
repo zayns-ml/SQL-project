@@ -46,7 +46,7 @@ SQL, Python, and Tableau stood out as the core technical skills required for top
 
 I counted how often skills appeared across remote data analyst job postings to see baseline employer demand.
 
-| Skill | Job Postings |
+| Skill | Demand Count |
 | --- | --- |
 | SQL | 7,291 |
 | Excel | 4,611 |
