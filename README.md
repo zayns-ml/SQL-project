@@ -28,7 +28,7 @@ I looked at the highest-paying remote data analyst roles ranked by reported annu
 | AT&T | Associate Director – Data Insights | $255,829.50 |
 | Pinterest | Data Analyst, Marketing | $232,423 |
 
-These results show that select remote data analyst roles pay well above $200K.
+These results show that some remote data analyst roles pay well above $200K.
 
 ### 2. Skills Required for Top-Paying Jobs
 
@@ -40,7 +40,7 @@ I checked which skills appeared most frequently across the 10 highest-paying rem
 | Python | 7 |
 | Tableau | 6 |
 
-SQL, Python, and Tableau stood out as the core technical skills tied to these top-paying listings.
+SQL, Python, and Tableau stood out as the core technical skills required for top-paying jobs.
 
 ### 3. Most In-Demand Skills
 
@@ -66,12 +66,12 @@ I compared average salaries across skills to see which ones have higher pay.
 - PostgreSQL, GCP, Scala, and Scikit-learn sit at the bottom of this top-25 list ($121k-$125k)
 
 Takeaway:
-- Engineering and deployment skills (like PySpark, Databricks, and Kubernetes) pay more than basic analysis skills.
-- Common core skills have lower pay because they show up in many entry-level roles, while specialised skills pay much higher.
+- Specialised skills such as engineering and deployment skills (e.g PySpark, Databricks, and Kubernetes) pay much higher than basic analysis skills.
+- Common core skills have lower pay because they show up in many entry-level roles.
 
 ### 5. Optimal Skills to Learn
 
-To balance pay with real job volume, I compared demand counts and average salaries, filtering to skills with more than 10 job postings so small sample sizes would not skew the picture.
+To balance pay with real job volume, I compared demand counts and average salaries.
 
 | Skill | Job Postings | Average Salary |
 | --- | --- | --- |
@@ -84,7 +84,7 @@ To balance pay with real job volume, I compared demand counts and average salari
 
 Go had the highest average salary in this filtered view, while Python and Tableau offered much higher posting counts. Cloud data platforms like Snowflake and Azure struck a solid middle ground between salary and demand.
 
-Takeaway: High average pay does not always guarantee high job volume. Looking at both demand and salary together gives a much more realistic view of what to learn next.
+Takeaway: High average pay does not always guarantee high job volume. Looking at both demand and salary together gives a much more realistic view of what to skills to learn next.
 
 ## What I Learned
 While working on this project, I practised:
