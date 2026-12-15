@@ -58,7 +58,7 @@ I checked which skills appeared most frequently across the 10 highest-paying job
 | Python | 7 |
 | Tableau | 6 |
 
-Anyone aiming for high-paying data analyst roles, advanced proficiency in SQL is very essential. Python, and Tableau also stood out among the core technical skills required for top-paying jobs.
+For anyone aiming for high-paying data analyst roles, advanced proficiency in SQL is very essential. Python, and Tableau also stood out among the core technical skills required for top-paying jobs.
 
 ### 3. Most In-Demand Skills
 
@@ -100,7 +100,7 @@ To balance pay with real job volume, I compared demand counts and average salari
 | Tableau | 230 | $99,288 |
 | SQL Server | 35 | $97,786 |
 
-Go had the highest average salary in this filtered view, while Python and Tableau offered much higher posting counts. Cloud data platforms like Snowflake and Azure struck a solid middle ground between salary and demand.
+Go had the highest average salary, while Python and Tableau offered much higher posting counts. Cloud data platforms like Snowflake and Azure struck a solid middle ground between salary and demand.
 
 From this, we can conclude that high average pay does not always guarantee high job volume. Looking at both demand and salary together gives a much more realistic view of what to skills to learn next.
 
