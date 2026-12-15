@@ -46,6 +46,9 @@ LIMIT 10;
 ````
 The result of the top 10 paying data analyst roles span from $184,000 to $650,000. This shows that some remote data analyst roles pay well, the highest **$650,000**!
 
+![result](Assests/photo_2026-12-15_14-04-04.jpg)
+
+
 ### 2. Skills Required for Top-Paying Jobs
 
 I checked which skills appeared most frequently across the 10 highest-paying remote job postings.
