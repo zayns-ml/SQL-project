@@ -66,7 +66,7 @@ I compared average salaries across skills to see which ones have higher pay.
 - PostgreSQL, GCP, Scala, and Scikit-learn sit at the bottom of this top-25 list ($121k-$125k)
 
 This result shows that:
-- Specialised skills such as in engineering and deployment skills (e.g PySpark, Databricks, and Kubernetes) pay much higher than basic analysis skills.
+- Specialised skills such as in ML, data engineering, deployment, cloud computing,etc (e.g PySpark, Databricks, and Kubernetes) pay much higher than basic analysis skills.
 - Common core skills have lower pay because they show up in many entry-level roles.
 
 ### 5. Optimal Skills to Learn
