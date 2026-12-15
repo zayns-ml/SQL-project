@@ -62,7 +62,7 @@ I compared average salaries across skills to see which ones have higher pay.
 
 ![alt text](Assests/photo_2026-12-15_08-45-06.jpg)
 
-- PySpark had the highest average salary at around $208K.
+- PySpark had the highest average salary at around $207K.
 - PostgreSQL, GCP, Scala, and Scikit-learn sit at the bottom of this top-25 list ($121k-$125k)
 
 Takeaway:
