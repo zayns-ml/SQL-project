@@ -62,7 +62,7 @@ SQL, Python, and Tableau stood out as the core technical skills required for top
 
 ### 3. Most In-Demand Skills
 
-I counted how often skills appeared across remote data analyst job postings to see baseline employer demand.
+I counted how often skills appeared across data analyst job postings to see baseline employer demand.
 
 | Skill | Demand Count |
 | --- | --- |
